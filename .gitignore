@@ -1,0 +1,25 @@
+
+# Dependencias de Node.js
+node_modules/
+
+# Archivos de construcción y distribución
+dist/
+coverage/
+
+# Archivos de entorno
+.env
+
+# Archivos de logs
+*.log
+
+# Archivos temporales y binarios
+*.zip
+*.apk
+*.tgz
+bin/
+
+# Resultados y archivos generados
+results/
+
+# Archivos del sistema
+*.DS_Store
