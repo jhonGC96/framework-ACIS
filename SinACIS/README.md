@@ -22,10 +22,13 @@ npm install
 
 ---
 
+
 ## 🧪 Ejecución de Pruebas
 
+Puedes ejecutar las pruebas con:
+
 ```bash
-npm test
+npx wdio run ./wdio.conf.js
 ```
 
 ---
