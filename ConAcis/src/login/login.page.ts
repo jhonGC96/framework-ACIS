@@ -17,7 +17,7 @@ export class WelcomePage extends Page {
 
 }
 
-   async login(username: string, password: string) {
+   async login(password: string, username: string) {
        await (await this.usernameInput).setValue(username);
        await (await this.passwordInput).setValue(password);
        await (await $('button[type=submit]')).click();

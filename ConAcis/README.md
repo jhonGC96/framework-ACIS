@@ -1,17 +1,50 @@
-## ConAcis Testing Project
 
-This project is meant to run tests for ConAcis.  
+# ConAcis
 
------------------------
+Este proyecto es un ejemplo de automatización **con ACIS**.
 
-### 1. Installation
+---
 
-You need to have the following previous requirements met:
-- NodeJS >=v18
-- NPM properly configured against [Artifactory](https://artifactory.globaldevtools.bbva.com/)
-- Java 8 or higher installed (otherwise you won't be able to use local browsers)
+## 🛠️ Generador de proyectos ACIS (opcional)
 
-> The use of [**VSCode**](https://code.visualstudio.com/?wt.mc_id=DX_841432) for coding is strongly recommended. You may also want to install [Cucumber Gherkin Full Support](https://marketplace.visualstudio.com/items?itemName=alexkrechik.cucumberautocomplete) plugin for a better Gherkin handling.  
+Si deseas crear un **nuevo proyecto ACIS** desde cero, primero instala el generador globalmente:
+
+```bash
+npm i -g yo generator-acis
+```
+
+Para trabajar con este proyecto existente, solo necesitas seguir las instrucciones de instalación de dependencias.
+
+---
+## ⚙️ Requisitos
+
+- [Node.js 20.10.0](https://nodejs.org/)
+- [npm](https://www.npmjs.com/)
+- [WebdriverIO](https://webdriver.io/)
+- Java 8 o superior (para uso de navegadores locales)
+
+---
+
+
+## 📦 Instalación
+
+Ejecuta en esta carpeta:
+
+```bash
+npm install
+```
+
+---
+
+## 🧪 Ejecución de Pruebas
+
+```bash
+npm t
+```
+
+---
+
+## 📁 Estructura y convenciones
 
 -----------------------
 
@@ -26,11 +59,20 @@ This project is scaffolded with some samples but of course feel free to modify, 
 - **\*.hooks\*.ts** - Files are automatically loaded as Cucumber hooks.
 - **\*.feature** - Files are automatically loaded as Gherkin files for Cucumber.
 
-For a more complete explanation about the code structure, check the documentation about **[page objects](https://globaldevtools.bbva.com/bitbucket/projects/BGT/repos/e2e-js-framework/browse/packages/wdio-page-objects/README.md)** and our **[Cucumber-runner](https://globaldevtools.bbva.com/bitbucket/projects/BGT/repos/e2e-js-framework/browse/packages/cucumber-runner/README.md)**.  
+
+Para una explicación más completa sobre la estructura del código, revisa la documentación de **[page objects](https://globaldevtools.bbva.com/bitbucket/projects/BGT/repos/e2e-js-framework/browse/packages/wdio-page-objects/README.md)** y nuestro **[Cucumber-runner](https://globaldevtools.bbva.com/bitbucket/projects/BGT/repos/e2e-js-framework/browse/packages/cucumber-runner/README.md)**.  
 
 ---
 
-#### 2.1 Migration To Async Mode [Breaking Change]
+
+---
+
+## 📝 Notas
+
+- No subas binarios ni resultados al repositorio.
+- Consulta el README principal para más información general.
+
+---
 
 As from version v4, considering the [evolution of technologies](https://webdriver.io/blog/2021/07/28/sync-api-deprecation/) Acis underlies, the framework stops giving support to tests in sync mode. This means that the packages [wdio-sync](https://github.com/webdriverio/webdriverio/tree/v6.12.1/packages/wdio-sync) and [fibers](https://github.com/laverdet/node-fibers) are not included anymore, either as a part of the framework core or as dependencies available to the users.
 
